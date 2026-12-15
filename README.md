@@ -13,7 +13,6 @@ Built from the [labsyspharm/blank-method-microsite](https://github.com/labsyspha
 | `docs/goals.md` | Goals and deliverables |
 | `docs/timeline/` | Timeline (Gantt chart) with Year 1 and Year 2 pages |
 | `docs/people.md` | Project lead, roles, partners (UO, Beacon Research Lab) |
-| `docs/funding.md` | Award amounts and RHTP background |
 | `docs/contact.md` | Contact information |
 
 ## Editing the timeline
