@@ -8,7 +8,7 @@ hero_ctas:
   - label: "ABOUT THE PROJECT"
     link: "overview.html"
   - label: "TIMELINE"
-    link: "timeline/timeline.html"
+    link: "#project-timeline"
 ---
 
 # About this project
@@ -32,9 +32,21 @@ The project is led by **Heather Murphy**, Early Learning Center Program Administ
 
 **Year 2 (budget period 2): implement, measure, and improve.** Pilot TSEL and the Pyramid Model, run monthly professional learning communities, share quarterly data dashboards on behavioral health access, hold mid-year adjustment sessions, and offer specialized workshops.
 
-[See the full timeline](timeline/timeline.html){: .btn .btn-primary .mr-2 }
-[Project goals](goals.html){: .btn .btn-outline }
+## Project timeline
 
+The project runs from **July 1, 2026 to September 30, 2028**. Budget period 1 runs through September 30, 2027, and budget period 2 runs from October 1, 2027 to September 30, 2028. Hover over a bar to see its dates and who leads it.
+
+{% include gantt.html %}
+
+[Project goals](goals.html){: .btn .btn-primary .mr-2 }
+[News & updates](news.html){: .btn .btn-outline }
+
+## Latest news
+
+{% for n in site.data.news limit: 2 %}
+**{{ n.date | date: "%B %-d, %Y" }}: {{ n.title }}.** {{ n.body }}
+
+{% endfor %}
 ## Funding
 
 This project is supported by a Catalyst Grant from the **Oregon Health Authority's Rural Health Transformation Program**, funded by the Centers for Medicare & Medicaid Services (CMS). Learn more on the [OHA RHTP Awards page](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx).

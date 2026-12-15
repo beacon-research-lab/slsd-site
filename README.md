@@ -8,16 +8,20 @@ Built from the [labsyspharm/blank-method-microsite](https://github.com/labsyspha
 
 | File | Page |
 |:--|:--|
-| `docs/index.markdown` | Home (hero, at-a-glance figures) |
+| `docs/index.markdown` | Home (hero, at-a-glance figures, timeline chart, latest news) |
 | `docs/overview.md` | Project overview, approach, RHTP targets |
 | `docs/goals.md` | Goals and deliverables |
-| `docs/timeline/` | Timeline (Gantt chart) with Year 1 and Year 2 pages |
+| `docs/news.md` | News & updates, listed from `docs/_data/news.yml` |
 | `docs/people.md` | Project lead, roles, partners (UO, Beacon Research Lab) |
 | `docs/contact.md` | Contact information |
 
 ## Editing the timeline
 
-Every activity lives in **`docs/_data/activities.yml`**. The Gantt chart (`docs/_includes/gantt.html`) and the activity cards (`docs/_includes/activity_table.html`) are generated from it, so edit dates, leads, or deliverables there and both update.
+Every activity lives in **`docs/_data/activities.yml`**. The Gantt chart on the home page (`docs/_includes/gantt.html`) is generated from it.
+
+## Posting news
+
+Add an entry at the top of **`docs/_data/news.yml`** (date, title, body). The News & updates page lists all entries and the home page shows the latest two.
 
 Sources: the project plan (Table 5.1, RHTP-0122), OHA's Catalyst award notice of 6/30/2026, and the [OHA RHTP Awards page](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx). Four end dates in the plan named days that don't exist (09/31, 11/31, 04/31, 06/31); they are shown as the last day of that month.
 

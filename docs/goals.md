@@ -15,7 +15,7 @@ nav_order: 3
 {:toc}
 </details>
 
-These goals summarize the activities and intended results in the project plan. See the [timeline](timeline/timeline.html) for dates and responsible staff.
+These goals summarize the activities and intended results in the project plan. See the [timeline on the home page](index.html#project-timeline) for dates.
 
 ## 1. Build strong teams with clear roles
 
