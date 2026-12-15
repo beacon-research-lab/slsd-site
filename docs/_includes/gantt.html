@@ -1,0 +1,43 @@
+{%- comment -%}
+Gantt chart of the project plan, drawn from _data/activities.yml.
+Columns are months from July 2026 (index 0) to September 2028 (index 26).
+Pass include.period=1 or 2 to show one budget period; omit to show all.
+{%- endcomment -%}
+{%- assign months = "Jul,Aug,Sep,Oct,Nov,Dec,Jan,Feb,Mar,Apr,May,Jun" | split: "," -%}
+<div class="gantt-wrap" role="region" aria-label="Project timeline chart" tabindex="0">
+<div class="gantt" style="--months: 27;">
+  <div class="gantt-row gantt-head">
+    <div class="gantt-label"></div>
+    <div class="gantt-track">
+      <span class="gantt-year" style="grid-column: 1 / span 6;">2026</span>
+      <span class="gantt-year" style="grid-column: 7 / span 12;">2027</span>
+      <span class="gantt-year" style="grid-column: 19 / span 9;">2028</span>
+      {%- for i in (0..26) -%}
+        {%- assign m = i | modulo: 12 -%}
+        <span class="gantt-month" style="grid-column: {{ i | plus: 1 }}; grid-row: 2;">{{ months[m] | slice: 0 }}</span>
+      {%- endfor -%}
+      <span class="gantt-bp gantt-bp1" style="grid-column: 1 / span 15;">Budget period 1 · Jul 2026 – Sep 2027</span>
+      <span class="gantt-bp gantt-bp2" style="grid-column: 16 / span 12;">Budget period 2 · to Sep 2028</span>
+    </div>
+  </div>
+  {%- for a in site.data.activities -%}
+    {%- if include.period and include.period != a.period -%}{%- continue -%}{%- endif -%}
+    {%- assign s = a.start | split: "-" -%}
+    {%- assign e = a.end | split: "-" -%}
+    {%- assign si = s[0] | minus: 2026 | times: 12 | plus: s[1] | minus: 7 -%}
+    {%- assign ei = e[0] | minus: 2026 | times: 12 | plus: e[1] | minus: 7 -%}
+    {%- assign span = ei | minus: si | plus: 1 -%}
+  <div class="gantt-row">
+    <div class="gantt-label"><span class="gantt-num">{{ a.id }}</span> {{ a.title }}</div>
+    <div class="gantt-track">
+      <span class="gantt-bar gantt-{{ a.target | downcase }}" style="grid-column: {{ si | plus: 1 }} / span {{ span }};" title="{{ a.title }} · {{ a.dates }} · {{ a.lead }}"><span class="sr-only">{{ a.dates }}</span></span>
+    </div>
+  </div>
+  {%- endfor -%}
+</div>
+</div>
+<p class="gantt-legend fs-2">
+  <span class="gantt-key gantt-hc2a"></span> HC2a &nbsp;
+  <span class="gantt-key gantt-hc2f"></span> HC2f &nbsp;
+  <span class="gantt-key gantt-hc4c"></span> HC4c &nbsp;·&nbsp; RHTP Healthy Communities &amp; Prevention targets named in the project plan. Hover a bar for dates and lead.
+</p>

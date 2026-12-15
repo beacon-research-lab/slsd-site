@@ -1,0 +1,52 @@
+// Site-specific styles for the South Lane RHTP Catalyst microsite.
+$slsd-teal: #1f6f78;
+$slsd-green: #4f8a3c;
+$slsd-gold: #c98a1b;
+
+.nowrap { white-space: nowrap; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+// At-a-glance stat tiles
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.glance-tile { border: 1px solid #e3e6ea; border-radius: 6px; padding: 1rem 1.1rem; background: #fafbfc; }
+.glance-value { display: block; font-size: 1.6rem; font-weight: 600; color: $slsd-teal; line-height: 1.2; }
+.glance-label { display: block; font-size: .85rem; color: #5c6670; margin-top: .25rem; }
+
+// Target colours (used by Gantt bars, legend keys and table labels)
+.gantt-hc2a, .label-hc2a { background: $slsd-teal !important; }
+.gantt-hc2f, .label-hc2f { background: $slsd-green !important; }
+.gantt-hc4c, .label-hc4c { background: $slsd-gold !important; }
+.label-hc2a, .label-hc2f, .label-hc4c { color: #fff; text-transform: none; }
+
+// Gantt chart
+.gantt-wrap { overflow-x: auto; margin: 1rem 0; }
+.gantt { min-width: 860px; font-size: .8rem; }
+.gantt-row { display: grid; grid-template-columns: 240px 1fr; align-items: center; border-bottom: 1px solid #eef0f2; }
+.gantt-label { padding: .35rem .5rem .35rem 0; line-height: 1.25; }
+.gantt-num { display: inline-block; min-width: 1.4em; color: #8a939c; }
+.gantt-track { display: grid; grid-template-columns: repeat(var(--months), 1fr); position: relative; height: 100%; min-height: 1.9rem; align-items: center;
+  background-image: repeating-linear-gradient(to right, transparent 0, transparent calc(100% / var(--months) - 1px), #f0f2f4 calc(100% / var(--months) - 1px), #f0f2f4 calc(100% / var(--months)));
+}
+.gantt-head .gantt-track { background: none; grid-template-rows: auto auto auto; row-gap: 2px; padding-bottom: 4px; }
+.gantt-year { grid-row: 1; font-weight: 600; color: #333; border-left: 2px solid #c9ced3; padding-left: 4px; }
+.gantt-month { text-align: center; color: #8a939c; font-size: .7rem; }
+.gantt-bp { grid-row: 3; font-size: .7rem; text-align: center; padding: 2px 0; border-radius: 3px; color: #fff; }
+.gantt-bp1 { background: #5c6670; }
+.gantt-bp2 { background: #8a939c; margin-left: 2px; }
+.gantt-bar { grid-row: 1; height: 1.1rem; border-radius: 3px; opacity: .92; }
+.gantt-legend { color: #5c6670; }
+.gantt-key { display: inline-block; width: .9em; height: .9em; border-radius: 2px; vertical-align: middle; }
+
+// Person card
+.person { display: grid; grid-template-columns: 1fr; gap: .25rem; border-left: 4px solid $slsd-teal; padding: .5rem 1rem; margin: 1rem 0; background: #fafbfc; }
+
+// Activity cards
+.activities { margin-top: 2rem; }
+.activity { border: 1px solid #e3e6ea; border-radius: 6px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+.activity-head { display: flex; align-items: center; gap: .6rem; }
+.activity-num { flex: none; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: #eef0f2; color: #5c6670; font-weight: 600; display: inline-flex; align-items: center; justify-content: center; font-size: .85rem; }
+.activity-title { margin: 0 !important; flex: 1; font-size: 1.05rem !important; text-transform: none !important; }
+.activity-dates { color: #5c6670; font-size: .85rem; margin: .4rem 0 .5rem; }
+.activity-meta { display: grid; grid-template-columns: 8.5rem 1fr; gap: .25rem .75rem; margin: .5rem 0 0; font-size: .9rem; }
+.activity-meta dt { font-weight: 600; color: #333; }
+.activity-meta dd { margin: 0; }

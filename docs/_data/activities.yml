@@ -1,0 +1,179 @@
+# Project plan and timeline (Table 5.1, RHTP Organization ID RHTP-0122).
+# start/end are "YYYY-MM" months; the source plan's exact day ranges are kept in `dates`.
+# period: 1 or 2 = RHTP budget period named in the plan.
+- id: 1
+  title: Form the implementation team
+  activity: Form an implementation team with members representing administration, teachers, support staff, and community partners.
+  target: HC2f
+  dates: "07/01/26 – 08/31/26"
+  start: "2026-07"
+  end: "2026-08"
+  lead: Project Administrator
+  deliverables: Implementation team roster with assigned roles; team meeting calendar and sample agendas; attendance records.
+  period: 1
+  phase: Build the foundation
+- id: 2
+  title: Build the SEL/CCS team
+  activity: Build the SEL/CCS team following the PBIS teaming structure process.
+  target: HC4c
+  dates: "08/01/26 – 09/30/26"
+  start: "2026-08"
+  end: "2026-09"
+  lead: SEL Supervisor, CCS Supervisor/Project Manager, and Project Administrator
+  deliverables: Recorded SEL/CCS team structures with assigned roles; team meeting calendar and sample agendas; orientation/training attendance records.
+  period: 1
+  phase: Build the foundation
+- id: 3
+  title: Map services and partners
+  activity: Services and resource mapping to identify key internal and external partners for behavioral health access in school settings.
+  target: HC2a
+  dates: "08/01/26 – 11/30/26"
+  start: "2026-08"
+  end: "2026-11"
+  lead: CCS, SEL, SEL Supervisor, CCS Supervisor/Project Manager
+  deliverables: Initial stakeholder map.
+  period: 1
+  phase: Understand needs and resources
+- id: 4
+  title: Community needs assessment
+  activity: Needs assessment through surveys, focus groups, and interviews with students, staff, and families.
+  target: HC2a
+  dates: "09/01/26 – 11/30/26"
+  start: "2026-09"
+  end: "2026-11"
+  lead: University of Oregon, Department of Education
+  deliverables: Needs assessment report outlining key findings and priorities.
+  period: 1
+  phase: Understand needs and resources
+- id: 5
+  title: Develop a shared vision
+  activity: Develop a shared vision for the Transformative SEL, PBIS, and Pyramid Model implementation framework.
+  target: HC2f
+  dates: "10/01/26 – 11/30/26"
+  start: "2026-10"
+  end: "2026-11"
+  lead: Project Administrator, SEL Supervisor, CCS Supervisor/Project Manager
+  deliverables: Written vision statement identifying core values and culturally responsive practices, endorsed by leadership and advisory groups.
+  period: 1
+  phase: Plan together
+- id: 6
+  title: Inventory SEL/PBIS programs
+  activity: Resource mapping to create an inventory of current SEL/PBIS programs, materials, and policies, and identify gaps and opportunities for integration.
+  target: HC2f
+  dates: "11/01/26 – 01/31/27"
+  start: "2026-11"
+  end: "2027-01"
+  lead: CCS Supervisor/Project Manager; University of Oregon, Department of Education
+  deliverables: Inventory report completed and shared with stakeholders.
+  period: 1
+  phase: Understand needs and resources
+- id: 7
+  title: Launch the family & community advisory group
+  activity: Launch an advisory group formed from family and community advisory groups for ongoing feedback.
+  target: HC4c
+  dates: "12/01/26 – 06/01/27"
+  start: "2026-12"
+  end: "2027-06"
+  lead: Project Administrator
+  deliverables: Session agendas and materials; attendance records; summary reports of sessions.
+  period: 1
+  phase: Engage families and community
+- id: 8
+  title: Select evidence-based curricula
+  activity: Review evidence-based SEL, PBIS, and Pyramid Model programming, and select core curricula/interventions and professional learning resources.
+  target: HC2f
+  dates: "01/01/27 – 02/28/27"
+  start: "2027-01"
+  end: "2027-02"
+  lead: SEL Supervisor
+  deliverables: Selection criteria and rationale documented for chosen frameworks.
+  period: 1
+  phase: Plan together
+- id: 9
+  title: Write the implementation plan
+  activity: Develop an implementation plan with benchmarks, defined roles, responsibilities, and communication channels.
+  target: HC2f
+  dates: "01/01/27 – 03/01/27"
+  start: "2027-01"
+  end: "2027-03"
+  lead: SEL Supervisor, CCS Supervisor/Project Manager, Project Administrator
+  deliverables: Implementation plan with clear benchmarks, published and shared.
+  period: 1
+  phase: Plan together
+- id: 10
+  title: Professional development
+  activity: Professional development for staff and leaders on TSEL, PBIS, the Pyramid Model, and culturally responsive practices.
+  target: HC2f
+  dates: "03/01/27 – 04/30/27"
+  start: "2027-03"
+  end: "2027-04"
+  lead: SEL Supervisor, CCS Supervisor/Project Manager, Project Administrator
+  deliverables: Professional learning plan outline with defined competencies, participants, and timeline.
+  period: 1
+  phase: Build staff capacity
+- id: 11
+  title: Family info sessions & listening circles
+  activity: Hold informational sessions and listening circles for families and community partners.
+  target: HC4c
+  dates: "04/01/27 – 05/31/27"
+  start: "2027-04"
+  end: "2027-05"
+  lead: CCS Supervisor/Project Manager, Project Administrator
+  deliverables: Session agendas and materials; attendance records; summary reports of sessions and listening circles.
+  period: 1
+  phase: Engage families and community
+- id: 12
+  title: Pilot TSEL & Pyramid Model
+  activity: Implement the TSEL and Pyramid Model framework in pilot sites.
+  target: HC2f
+  dates: "05/01/27 – 06/30/27"
+  start: "2027-05"
+  end: "2027-06"
+  lead: SEL Supervisor, SEL; University of Oregon, Department of Education
+  deliverables: Implementation fidelity checklist completed by staff at pilot sites.
+  period: 2
+  phase: Implement and sustain
+- id: 13
+  title: Monthly professional learning communities
+  activity: Begin monthly professional learning communities with school staff to review the implementation process for identifying and connecting children and families to social supports.
+  target: HC4c
+  dates: "08/01/27 – 06/30/28"
+  start: "2027-08"
+  end: "2028-06"
+  lead: SEL and CCS
+  deliverables: Meeting agendas and materials; attendance records; summary reports of implementation challenges and shared successes.
+  period: 2
+  phase: Implement and sustain
+- id: 14
+  title: Collect & analyze outcome data
+  activity: Collect and analyze implementation and outcome data on behavioral health access (child/family behavioral health access, engagement, perceived need).
+  target: HC2a
+  dates: "08/01/27 – 06/30/28"
+  start: "2027-08"
+  end: "2028-06"
+  lead: University of Oregon, Department of Education; SEL; CCS; CCS Supervisor/Project Manager
+  deliverables: Quarterly data dashboards generated and shared with leadership.
+  period: 2
+  phase: Measure and improve
+- id: 15
+  title: Mid-year adjustment sessions
+  activity: Mid-year adjustment sessions to refine strategies and materials based on feedback and data, and to address equity and access issues to behavioral health services as they arise.
+  target: HC2a
+  dates: "01/01/28 – 03/31/28"
+  start: "2028-01"
+  end: "2028-03"
+  lead: Project Administrator
+  deliverables: List of adjustments to strategies and materials.
+  period: 2
+  phase: Measure and improve
+- id: 16
+  title: Specialized workshops
+  activity: Provide specialized workshops (for example, culturally responsive PBIS and advanced SEL strategies).
+  target: HC2f
+  dates: "01/01/28 – 03/31/28"
+  start: "2028-01"
+  end: "2028-03"
+  lead: University of Oregon, Department of Education; CCS; SEL
+  deliverables: Workshop agendas and materials; attendance records; participant feedback summary.
+  period: 2
+  phase: Build staff capacity

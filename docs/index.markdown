@@ -1,0 +1,38 @@
+---
+layout: default
+title: Home
+nav_order: 1
+hero_heading: "Belonging & Community Connection"
+hero_body: "A Continuum of Care for Rural Prevention and Wellness. A two-year South Lane School District project funded by Oregon's Rural Health Transformation Program (RHTP) Catalyst Grants."
+hero_ctas:
+  - label: "ABOUT THE PROJECT"
+    link: "overview.html"
+  - label: "TIMELINE"
+    link: "timeline/timeline.html"
+---
+
+# About this project
+
+South Lane School District, through the **South Lane Early Learning Center** in Cottage Grove, Oregon, is building a connected system of prevention and wellness supports for children, families, and school staff in our rural community. The project brings together three proven frameworks, **Transformative Social-Emotional Learning (TSEL)**, **Positive Behavioral Interventions and Supports (PBIS)**, and the **Pyramid Model**, with Community Care Specialists who help connect children and families to behavioral health and social supports.
+
+The project is led by **Heather Murphy**, Early Learning Center Program Administrator, in partnership with the **University of Oregon**.
+
+<div class="glance">
+  <div class="glance-tile"><span class="glance-value">$1,024,220</span><span class="glance-label">Total RHTP Catalyst award</span></div>
+  <div class="glance-tile"><span class="glance-value">2 years</span><span class="glance-label">July 1, 2026 – September 30, 2028</span></div>
+  <div class="glance-tile"><span class="glance-value">{{ site.data.activities | size }}</span><span class="glance-label">Planned activities across two budget periods</span></div>
+  <div class="glance-tile"><span class="glance-value">3</span><span class="glance-label">RHTP targets: HC2a, HC2f, HC4c</span></div>
+</div>
+
+## What we're doing
+
+**Year 1 (budget period 1): plan together.** Form an implementation team and an SEL/CCS team, map services and community partners, run a needs assessment with students, staff, and families, agree on a shared vision, choose evidence-based curricula, write an implementation plan, train staff, and open regular channels for family and community voice.
+
+**Year 2 (budget period 2): implement, measure, and improve.** Pilot TSEL and the Pyramid Model, run monthly professional learning communities, share quarterly data dashboards on behavioral health access, hold mid-year adjustment sessions, and offer specialized workshops.
+
+[See the full timeline](timeline/timeline.html){: .btn .btn-primary .mr-2 }
+[Project goals](goals.html){: .btn .btn-outline }
+
+## Funding
+
+This project is supported by a Catalyst Grant from the **Oregon Health Authority's Rural Health Transformation Program**, funded by the Centers for Medicare & Medicaid Services (CMS). [Learn more about the funding](funding.html).

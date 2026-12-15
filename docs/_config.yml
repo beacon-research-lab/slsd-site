@@ -1,0 +1,52 @@
+# Site settings for the South Lane School District RHTP Catalyst project microsite.
+# Built from the labsyspharm/blank-method-microsite template.
+# This file is NOT reloaded automatically by `bundle exec jekyll serve`; restart the server after editing.
+
+title: "Belonging & Community Connection"
+description: >-
+  South Lane School District's Rural Health Transformation Program (RHTP) Catalyst project:
+  a continuum of care for rural prevention and wellness, led by the South Lane Early Learning Center.
+logo: ""
+hero_background: "/assets/images/hero_background.jpg"
+
+# Build settings
+remote_theme: labsyspharm/just-the-docs-lsp
+heading_anchors: true
+
+# The theme's LSP/HiTS banner does not apply to this project
+banner_links:
+  lsp: false
+  hits: false
+
+back_to_top: true
+back_to_top_text: "Back to Top"
+
+# Footer
+footer_logos: []
+
+last_edit_timestamp: true
+last_edit_time_format: "%b %e %Y"
+
+gh_edit_link: false
+gh_edit_link_text: "Edit this page on GitHub."
+gh_edit_repository: "https://github.com/beacon-research-lab/slsd-site"
+gh_edit_branch: "main"
+gh_edit_source: docs
+gh_edit_view_mode: "tree"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
+  - jekyll-feed
+
+repository: beacon-research-lab/slsd-site
+
+exclude: ["node_modules/", "*.gemspec", "*.gem", "Gemfile", "Gemfile.lock", "package.json", "package-lock.json", "script/", "LICENSE.txt", "lib/", "bin/", "README.md", "Rakefile", "vendor/"]
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  startings: []
+  blanklines: false
+  profile: false
