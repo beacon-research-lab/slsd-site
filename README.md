@@ -12,7 +12,7 @@ Built from the [labsyspharm/blank-method-microsite](https://github.com/labsyspha
 | `docs/overview.md` | Project overview, approach, RHTP targets |
 | `docs/goals.md` | Goals and deliverables |
 | `docs/timeline/` | Timeline (Gantt chart) with Year 1 and Year 2 pages |
-| `docs/people.md` | Project lead, roles, partners |
+| `docs/people.md` | Project lead, roles, partners (UO, Beacon Research Lab) |
 | `docs/funding.md` | Award amounts and RHTP background |
 | `docs/contact.md` | Contact information |
 
@@ -35,3 +35,7 @@ bundle exec jekyll serve
 ```
 
 Then open http://localhost:4000/. On Ruby 3.2 or newer, the older Liquid version pinned by `github-pages` can fail with ``undefined method `tainted?'``; use Ruby 3.1, or preview via GitHub Pages.
+
+## Photos
+
+Add photos of district buildings and landscapes (no people) to `docs/assets/images/photos/` and list them in `docs/_data/photos.yml` with alt text and a credit. They then appear on the Home and Overview pages.

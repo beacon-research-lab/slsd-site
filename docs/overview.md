@@ -43,7 +43,13 @@ The work moves through four connected phases:
 
 ## Where
 
+{% include photo_band.html %}
+
 The project is based at the [South Lane Early Learning Center](https://www.slane.k12.or.us/early-learning-center-home), 1310 S. 8th Street, Cottage Grove, Oregon, part of [South Lane School District](https://www.slane.k12.or.us/). The Early Learning Center already offers language support, a Family Resource Center, Preschool Promise, Little Lions Child Development Center, Community Care Specialists, Kids in Transition to School (KITS), and Head Start.
+
+## Partners
+
+The project is a partnership between South Lane School District and the [University of Oregon](https://www.uoregon.edu). The UO [College of Education](https://education.uoregon.edu)'s [Beacon Research Lab](https://beacon-research-lab.github.io/beacon-research-lab/) supports the needs assessment, program inventory, outcome data, and evaluation. See [People & partners](people.html).
 
 ## RHTP targets
 

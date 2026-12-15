@@ -1,0 +1,11 @@
+{%- comment -%} Photo strip from _data/photos.yml; renders nothing until photos are added. {%- endcomment -%}
+{%- if site.data.photos and site.data.photos.size > 0 -%}
+<div class="photo-band">
+  {%- for p in site.data.photos limit: include.limit | default: 6 -%}
+  <figure class="photo">
+    <img src="{{ '/assets/images/photos/' | append: p.file | relative_url }}" alt="{{ p.alt }}" loading="lazy">
+    {%- if p.credit -%}<figcaption>{% if p.credit_url %}<a href="{{ p.credit_url }}">{{ p.credit }}</a>{% else %}{{ p.credit }}{% endif %}</figcaption>{%- endif -%}
+  </figure>
+  {%- endfor -%}
+</div>
+{%- endif -%}

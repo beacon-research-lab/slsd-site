@@ -28,9 +28,13 @@ The project plan assigns activities to these roles:
 
 ## Partners
 
+South Lane School District leads the project with the University of Oregon. UO's **Beacon Research Lab** brings research and evaluation expertise to the work with students, staff, and families.
+
+
 | Partner | Role |
 |:--|:--|
 | [South Lane School District](https://www.slane.k12.or.us/) | Grant recipient |
 | [South Lane Early Learning Center](https://www.slane.k12.or.us/early-learning-center-home) | Lead program and home of the project |
-| University of Oregon, Department of Education | Needs assessment, program inventory, pilot support, outcome data and dashboards, and specialized workshops |
+| [University of Oregon](https://www.uoregon.edu), [College of Education](https://education.uoregon.edu) | University partner: needs assessment, program inventory, pilot support, outcome data and dashboards, and specialized workshops |
+| [Beacon Research Lab](https://beacon-research-lab.github.io/beacon-research-lab/), University of Oregon | Research and evaluation partner, led by Mark Hammond, PhD, MPH. The lab does applied research on youth suicide prevention, school mental health, and rural health systems. |
 | Families and community partners | Advisory group members and participants in information sessions and listening circles |

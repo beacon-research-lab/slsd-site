@@ -15,7 +15,9 @@ hero_ctas:
 
 South Lane School District, through the **South Lane Early Learning Center** in Cottage Grove, Oregon, is building a connected system of prevention and wellness supports for children, families, and school staff in our rural community. The project brings together three proven frameworks, **Transformative Social-Emotional Learning (TSEL)**, **Positive Behavioral Interventions and Supports (PBIS)**, and the **Pyramid Model**, with Community Care Specialists who help connect children and families to behavioral health and social supports.
 
-The project is led by **Heather Murphy**, Early Learning Center Program Administrator, in partnership with the **University of Oregon**.
+The project is led by **Heather Murphy**, Early Learning Center Program Administrator, in partnership with the **University of Oregon** and its **[Beacon Research Lab](https://beacon-research-lab.github.io/beacon-research-lab/)** in the College of Education, which supports the project's needs assessment, data collection, and evaluation.
+
+{% include photo_band.html limit=3 %}
 
 <div class="glance">
   <div class="glance-tile"><span class="glance-value">$1,024,220</span><span class="glance-label">Total RHTP Catalyst award</span></div>
