@@ -42,3 +42,7 @@ Then open http://localhost:4000/. On Ruby 3.2 or newer, the older Liquid version
 ## Photos
 
 Add photos of district buildings and landscapes (no people) to `docs/assets/images/photos/` and list them in `docs/_data/photos.yml` with alt text and a credit. They then appear on the Home and Overview pages.
+
+## Partner logos
+
+Partners are listed in `docs/_data/partners.yml` and shown as a logo strip on the Home and People & partners pages. To add a logo, put the file (SVG or PNG, transparent background works best) in `docs/assets/images/logos/` and set that partner's `logo:` to the file name. Partners without a logo show their name.

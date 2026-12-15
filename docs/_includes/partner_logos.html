@@ -1,0 +1,14 @@
+{%- comment -%} Partner logo strip from _data/partners.yml. Partners without a logo file show their name. {%- endcomment -%}
+<ul class="partners" aria-label="Project partners">
+{%- for p in site.data.partners -%}
+  <li class="partner">
+    <a href="{{ p.url }}">
+      {%- if p.logo -%}
+        <img src="{{ '/assets/images/logos/' | append: p.logo | relative_url }}" alt="{{ p.name }} logo">
+      {%- endif -%}
+      <span class="partner-name">{{ p.name }}</span>
+    </a>
+    {%- if include.roles -%}<span class="partner-role">{{ p.role }}</span>{%- endif -%}
+  </li>
+{%- endfor -%}
+</ul>

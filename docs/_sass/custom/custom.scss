@@ -61,3 +61,11 @@ $slsd-gold: #c98a1b;
 .news-item { border-bottom: 1px solid #eef0f2; padding: .75rem 0 1rem; }
 .news-item h3 { margin-top: .1rem !important; text-transform: none !important; }
 .news-date { color: #5c6670; font-size: .8rem; margin: 0; }
+
+// Partner logos
+.partners { list-style: none; padding: 0 !important; margin: 1.25rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .6rem; }
+.partners .partner { min-width: 0; margin: 0 !important; border: 1px solid #e3e6ea; border-radius: 6px; padding: .75rem; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 6rem; }
+.partners .partner::before { content: none !important; }
+.partners a { white-space: normal; text-align: center; overflow-wrap: anywhere; display: flex; flex-direction: column; align-items: center; gap: .4rem; text-decoration: none; color: #333; font-size: .85rem; font-weight: 600; line-height: 1.25; }
+.partners img { height: 48px; width: auto; max-width: 160px; object-fit: contain; }
+.partner-role { display: block; font-size: .75rem; color: #5c6670; margin-top: .3rem; }

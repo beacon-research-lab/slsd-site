@@ -36,6 +36,10 @@ The project is led by **Heather Murphy**, Early Learning Center Program Administ
 
 This project is supported by a Catalyst Grant from the **Oregon Health Authority's Rural Health Transformation Program**, funded by the Centers for Medicare & Medicaid Services (CMS). Learn more on the [OHA RHTP Awards page](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx).
 
+## Partners
+
+{% include partner_logos.html %}
+
 ## What we're doing
 
 **Year 1 (budget period 1): plan together.** Form an implementation team and an SEL/CCS team, map services and community partners, run a needs assessment with students, staff, and families, agree on a shared vision, choose evidence-based curricula, write an implementation plan, train staff, and open regular channels for family and community voice.

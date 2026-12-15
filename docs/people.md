@@ -28,6 +28,8 @@ The project plan assigns activities to these roles:
 
 ## Partners
 
+{% include partner_logos.html roles=true %}
+
 South Lane School District leads the project with the University of Oregon. UO's **Beacon Research Lab** brings research and evaluation expertise to the work with students, staff, and families.
 
 

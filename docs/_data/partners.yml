@@ -1,0 +1,23 @@
+# Partner organizations shown in the logo strip (Home, People & partners) and footer.
+# To add a logo: put the file in docs/assets/images/logos/ and set `logo` to its file name.
+# Entries without a logo show as a text name until one is added.
+- name: South Lane School District
+  url: https://www.slane.k12.or.us/
+  role: Grant recipient and lead
+  logo:
+- name: South Lane Early Learning Center
+  url: https://www.slane.k12.or.us/early-learning-center-home
+  role: Lead program
+  logo:
+- name: University of Oregon, College of Education
+  url: https://education.uoregon.edu
+  role: University partner
+  logo:
+- name: Beacon Research Lab
+  url: https://beacon-research-lab.github.io/beacon-research-lab/
+  role: Research and evaluation partner
+  logo: beacon-research-lab.svg
+- name: Oregon Health Authority, Rural Health Transformation Program
+  url: https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx
+  role: Funder
+  logo:
