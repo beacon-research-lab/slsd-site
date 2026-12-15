@@ -26,6 +26,16 @@ The project is led by **Heather Murphy**, Early Learning Center Program Administ
   <div class="glance-tile"><span class="glance-value">3</span><span class="glance-label">RHTP targets: HC2a, HC2f, HC4c</span></div>
 </div>
 
+## Latest news
+
+{% for n in site.data.news limit: 2 %}
+**{{ n.date | date: "%B %-d, %Y" }}: {{ n.title }}.** {{ n.body }}
+
+{% endfor %}
+## Funding
+
+This project is supported by a Catalyst Grant from the **Oregon Health Authority's Rural Health Transformation Program**, funded by the Centers for Medicare & Medicaid Services (CMS). Learn more on the [OHA RHTP Awards page](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx).
+
 ## What we're doing
 
 **Year 1 (budget period 1): plan together.** Form an implementation team and an SEL/CCS team, map services and community partners, run a needs assessment with students, staff, and families, agree on a shared vision, choose evidence-based curricula, write an implementation plan, train staff, and open regular channels for family and community voice.
@@ -40,13 +50,3 @@ The project runs from **July 1, 2026 to September 30, 2028**. Budget period 1 ru
 
 [Project goals](goals.html){: .btn .btn-primary .mr-2 }
 [News & updates](news.html){: .btn .btn-outline }
-
-## Latest news
-
-{% for n in site.data.news limit: 2 %}
-**{{ n.date | date: "%B %-d, %Y" }}: {{ n.title }}.** {{ n.body }}
-
-{% endfor %}
-## Funding
-
-This project is supported by a Catalyst Grant from the **Oregon Health Authority's Rural Health Transformation Program**, funded by the Centers for Medicare & Medicaid Services (CMS). Learn more on the [OHA RHTP Awards page](https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx).
