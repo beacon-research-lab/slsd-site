@@ -22,7 +22,19 @@ back_to_top: true
 back_to_top_text: "Back to Top"
 
 # Footer
-footer_logos: [] # add entries here once partner logo files are in assets/images/logos/
+footer_logos:
+  - name: "South Lane School District"
+    image: "/assets/images/logos/south-lane-school-district.webp"
+    url: "https://www.slane.k12.or.us/"
+  - name: "University of Oregon"
+    image: "/assets/images/logos/university-of-oregon-white.svg"
+    url: "https://education.uoregon.edu"
+  - name: "Beacon Research Lab"
+    image: "/assets/images/logos/beacon-research-lab.svg"
+    url: "https://beacon-research-lab.github.io/beacon-research-lab/"
+  - name: "Oregon Health Authority"
+    image: "/assets/images/logos/oregon-health-authority-white.svg"
+    url: "https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx"
 
 last_edit_timestamp: true
 last_edit_time_format: "%b %e %Y"

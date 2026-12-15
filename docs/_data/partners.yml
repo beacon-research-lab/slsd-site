@@ -4,20 +4,20 @@
 - name: South Lane School District
   url: https://www.slane.k12.or.us/
   role: Grant recipient and lead
-  logo:
+  logo: south-lane-school-district.webp
 - name: South Lane Early Learning Center
   url: https://www.slane.k12.or.us/early-learning-center-home
   role: Lead program
-  logo:
+  logo: south-lane-school-district.webp
 - name: University of Oregon, College of Education
   url: https://education.uoregon.edu
   role: University partner
-  logo:
+  logo: university-of-oregon.svg
 - name: Beacon Research Lab
   url: https://beacon-research-lab.github.io/beacon-research-lab/
   role: Research and evaluation partner
   logo: beacon-research-lab.svg
-- name: Oregon Health Authority, Rural Health Transformation Program
+- name: Oregon Health Authority
   url: https://www.oregon.gov/oha/hpa/hp/pages/rhtp-awards.aspx
-  role: Funder
-  logo:
+  role: Funder, Rural Health Transformation Program
+  logo: oregon-health-authority.svg
